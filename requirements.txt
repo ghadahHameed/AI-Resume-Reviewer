@@ -1,0 +1,24 @@
+# Backend
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+pydantic==2.14.4
+python-multipart==0.0.34
+python-dotenv==1.2.4
+
+# Document processing
+pymupdf==2.2
+pymupdf-fonts==1.0.5
+python-docx==1.2.0
+beautifulsoup4==4.15.0
+
+# Matching (sentence-transformers installs torch 2.15.0)
+sentence-transformers==6.3.0
+numpy==2.5.5
+
+# Generative AI
+google-genai==3.9.0
+
+# Testing
+pytest==9.2.0
+httpx==0.28.1
+streamlit==1.68.0

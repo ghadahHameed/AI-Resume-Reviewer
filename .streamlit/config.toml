@@ -1,0 +1,7 @@
+[server]
+# Match the backend limit for job description files (MB)
+maxUploadSize = 10
+
+[browser]
+# Do not send usage statistics to Streamlit
+gatherUsageStats = false
